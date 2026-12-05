@@ -38,22 +38,22 @@ Total: **90,185** lines of code across **419** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 10,653 · **Forks**: 259 · **Open issues**: 95 · **Contributors**: 48
+- **Stars**: 10,655 · **Forks**: 261 · **Open issues**: 95 · **Contributors**: 48
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 1244 · **Open PRs**: 22 · **Closed issues**: 59 · **Open issues**: 36 · **Commits**: 3460
+- **Releases**: 29 · **Merged PRs**: 1244 · **Open PRs**: 23 · **Closed issues**: 59 · **Open issues**: 36 · **Commits**: 3460
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 18 | 1 | 2 | 0 | 18 |
-| last60d | 2026-10-05 | 0 | 31 | 1 | 2 | 0 | 34 |
-| 90d | 2026-09-05 | 0 | 49 | 1 | 3 | 0 | 51 |
-| last180d | 2026-06-07 | 1 | 96 | 4 | 6 | 0 | 115 |
-| 360d | 2025-12-09 | 2 | 155 | 4 | 8 | 2 | 176 |
-| last720d | 2024-12-14 | 6 | 313 | 5 | 13 | 8 | 651 |
+| 30d | 2026-11-05 | 0 | 17 | 2 | 2 | 0 | 18 |
+| last60d | 2026-10-06 | 0 | 31 | 2 | 2 | 0 | 34 |
+| 90d | 2026-09-06 | 0 | 48 | 2 | 3 | 0 | 51 |
+| last180d | 2026-06-08 | 1 | 95 | 5 | 6 | 0 | 115 |
+| 360d | 2025-12-10 | 2 | 155 | 5 | 8 | 2 | 176 |
+| last720d | 2024-12-15 | 6 | 313 | 6 | 13 | 8 | 651 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for fq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:06:17Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:39:55Z._
