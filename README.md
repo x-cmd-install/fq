@@ -14,13 +14,13 @@ x install fq
 
 ## Code insight
 
-Total: **90,203** lines of code across **420** files in the top 5 languages.
+Total: **90,228** lines of code across **420** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 77,179 | 7,222 | 9,735 | 340 |
+| Go | 77,201 | 7,223 | 9,737 | 340 |
 | Svg | 4,649 | 600 | 0 | 10 |
-| AsciiDoc | 3,167 | 167 | 1,145 | 2 |
+| AsciiDoc | 3,170 | 167 | 1,147 | 2 |
 | Xml | 3,050 | 14 | 24 | 59 |
 | Json | 1,363 | 0 | 2 | 9 |
 
@@ -33,27 +33,27 @@ Total: **90,203** lines of code across **420** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.18.0` (2026-08-25)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-08
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,659 · **Forks**: 264 · **Open issues**: 96 · **Contributors**: 49
+- **Stars**: 10,659 · **Forks**: 264 · **Open issues**: 96 · **Contributors**: 50
 
 ## Totals (cumulative)
 
-- **Releases**: 29 · **Merged PRs**: 1248 · **Open PRs**: 25 · **Closed issues**: 59 · **Open issues**: 37 · **Commits**: 3470
+- **Releases**: 29 · **Merged PRs**: 1249 · **Open PRs**: 24 · **Closed issues**: 60 · **Open issues**: 36 · **Commits**: 3473
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 18 | 4 | 2 | 1 | 19 |
-| last60d | 2026-10-09 | 0 | 30 | 4 | 2 | 1 | 33 |
-| 90d | 2026-09-09 | 0 | 47 | 4 | 3 | 1 | 51 |
-| last180d | 2026-06-11 | 1 | 98 | 7 | 6 | 1 | 120 |
-| 360d | 2025-12-13 | 2 | 159 | 7 | 8 | 3 | 182 |
-| last720d | 2024-12-18 | 6 | 317 | 8 | 13 | 9 | 661 |
+| 30d | 2026-11-09 | 0 | 19 | 3 | 2 | 1 | 21 |
+| last60d | 2026-10-10 | 0 | 30 | 3 | 2 | 1 | 35 |
+| 90d | 2026-09-10 | 0 | 47 | 3 | 3 | 1 | 53 |
+| last180d | 2026-06-12 | 1 | 99 | 6 | 6 | 1 | 122 |
+| 360d | 2025-12-14 | 2 | 160 | 6 | 8 | 3 | 184 |
+| last720d | 2024-12-19 | 6 | 315 | 7 | 13 | 9 | 664 |
 
 ## Release assets
 
@@ -76,4 +76,4 @@ Install metadata for fq lives in the [x-cmd/install](https://github.com/x-cmd/in
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:00:16Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:11:58Z._
